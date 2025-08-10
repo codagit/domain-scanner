@@ -4,6 +4,8 @@
 A high-speed, parallelized, and interactive VPNJantit domain scanner for Termux and Linux.  
 It collects free VPN server domains, allows stopping mid-scan, resolves them to IPs, and optionally pings them — all with colorful table output.
 
+---
+
 2️⃣ Features
 ## 🚀 Features
 - **Parallel scanning** for faster results.
@@ -12,6 +14,8 @@ It collects free VPN server domains, allows stopping mid-scan, resolves them to 
 - **Automatic dependency installation** (Termux-friendly).
 - **Optional DNS resolution** (Google's DNS API).
 - **Optional ping testing** (with average response time).
+
+---
 
 3️⃣ Requirements
 ## 📦 Requirements
@@ -23,7 +27,9 @@ It collects free VPN server domains, allows stopping mid-scan, resolves them to 
   - coreutils
   - busybox
   - grep
-  - dos2unix
+  - dos2unixhttps
+ 
+---
 
 4️⃣ Installation and Usage
 
@@ -49,8 +55,8 @@ dos2unix vpnjantit.sh
 
 ---
 
-## 5️⃣ How It Works
-markdown
+5️⃣ How It Works
+
 ## ⚙️ How It Works
 1. Installs all necessary dependencies automatically.
 2. Starts scanning VPNJantit country pages in parallel.
