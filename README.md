@@ -32,7 +32,7 @@ It collects free VPN server domains, allows stopping mid-scan, resolves them to 
 ### Quick one-liner:
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh)
-
+.
 
 
 Step-by-step:
