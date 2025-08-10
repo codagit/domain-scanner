@@ -50,7 +50,7 @@ dos2unix vpnjantit.sh
 ---
 
 ## 5️⃣ How It Works
-```markdown
+markdown
 ## ⚙️ How It Works
 1. Installs all necessary dependencies automatically.
 2. Starts scanning VPNJantit country pages in parallel.
@@ -58,3 +58,15 @@ dos2unix vpnjantit.sh
 4. Optionally resolve domains to IP addresses.
 5. Optionally ping resolved IPs to check latency.
 6. Displays results in a clean, colorful table.
+
+6️⃣ Output Files
+
+## 📂 Output Files
+- `vpnjantit_domains.txt` → List of collected domains.
+- `vpnjantit_ips.txt` → List of domains with their resolved IPs.
+
+---
+
+7️⃣ Example Output (Optional)
+
+#
