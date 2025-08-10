@@ -56,6 +56,7 @@ bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/h
 # Run it
 ```bash
 ./vpnjantit.sh
+```
 
 ---
 
