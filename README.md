@@ -41,7 +41,7 @@ bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/h
 
 ## Step-by-step:
 
-# Download the script
+### Download the script
 ```curl -sL "https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh" -o vpnjantit.sh
 ```
 
