@@ -33,10 +33,10 @@ It collects free VPN server domains, allows stopping mid-scan, resolves them to 
 bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh)
 ```
 
-Step-by-step:
+##Step-by-step:
 
 # Download the script
-curl -sL "https://raw.githubusercontent.com/USERNAME/REPO/main/vpnjantit.sh" -o vpnjantit.sh
+curl -sL "https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh" -o vpnjantit.sh
 
 # Make it executable
 chmod +x vpnjantit.sh
@@ -46,3 +46,15 @@ dos2unix vpnjantit.sh
 
 # Run it
 ./vpnjantit.sh
+
+---
+
+## 5️⃣ How It Works
+```markdown
+## ⚙️ How It Works
+1. Installs all necessary dependencies automatically.
+2. Starts scanning VPNJantit country pages in parallel.
+3. Press `CTRL+C` any time to stop the scan and save collected domains.
+4. Optionally resolve domains to IP addresses.
+5. Optionally ping resolved IPs to check latency.
+6. Displays results in a clean, colorful table.
