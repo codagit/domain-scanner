@@ -42,7 +42,7 @@ bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/h
 ##Step-by-step:
 
 # Download the script
-curl -sL "https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh" -o vpnjantit.sh
+```curl -sL "https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh" -o vpnjantit.sh
 
 # Make it executable
 ```chmod +x vpnjantit.sh```
@@ -51,7 +51,7 @@ curl -sL "https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/
 ```dos2unix vpnjantit.sh```
 
 # Run it
-```./vpnjantit.sh```
+```./vpnjantit.sh
 
 ---
 
