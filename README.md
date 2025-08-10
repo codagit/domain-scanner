@@ -43,7 +43,7 @@ bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/h
 
 # Download the script
 ```curl -sL "https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh" -o vpnjantit.sh
-```
+
 # Make it executable
 ```chmod +x vpnjantit.sh
 ```
