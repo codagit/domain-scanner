@@ -45,13 +45,13 @@ bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/h
 curl -sL "https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh" -o vpnjantit.sh
 
 # Make it executable
-chmod +x vpnjantit.sh
+```chmod +x vpnjantit.sh```
 
 # Ensure proper Unix line endings (just in case)
-dos2unix vpnjantit.sh
+```dos2unix vpnjantit.sh```
 
 # Run it
-./vpnjantit.sh
+```./vpnjantit.sh```
 
 ---
 
@@ -64,6 +64,8 @@ dos2unix vpnjantit.sh
 4. Optionally resolve domains to IP addresses.
 5. Optionally ping resolved IPs to check latency.
 6. Displays results in a clean, colorful table.
+
+---
 
 6️⃣ Output Files
 
