@@ -31,7 +31,9 @@ It collects free VPN server domains, allows stopping mid-scan, resolves them to 
 
 ### Quick one-liner:
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/USERNAME/REPO/main/vpnjantit.sh)
+bash <(curl -s https://raw.githubusercontent.com/codagit/scaner-vpnjantit/refs/heads/main/vpnjantit.sh)
+
+
 
 Step-by-step:
 
@@ -49,7 +51,7 @@ dos2unix vpnjantit.sh
 
 ---
 
-## 5️⃣ How It Works
+5️⃣ How It Works
 ```markdown
 ## ⚙️ How It Works
 1. Installs all necessary dependencies automatically.
