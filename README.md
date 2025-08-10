@@ -82,11 +82,9 @@ dos2unix vpnjantit.sh
 - `vpnjantit_ips.txt` → List of domains with their resolved IPs.
 
 ---
-
-7️⃣ Example Output (Optional)
-
+گ
 #
-8️⃣ License
+7️⃣ License
 
 ## 📜 License
 This project is licensed under the MIT License — feel free to modify and share.
