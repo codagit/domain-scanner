@@ -39,14 +39,20 @@ check_and_update_dependencies() {
     if [ ${#missing_packages[@]} -gt 0 ]; then
         echo -e "${C_FAIL}Missing packages: ${missing_packages[*]}${C_RESET}"
         echo -e "${C_HEADER}Installing missing packages...${C_RESET}"
-        pkg install "${missing_packages[@]}" -y
+        pkg install "${missing_packages[@]}" -y || {
+            echo -e "${C_FAIL}Failed to install packages. Please check your internet connection or Termux repository.${C_RESET}"
+            return 1
+        }
     else
         echo -e "${C_SUCCESS}All required packages are already installed.${C_RESET}"
     fi
 
     # Update package list and upgrade installed packages
     echo -e "${C_HEADER}Updating package list and upgrading packages...${C_RESET}"
-    pkg update -y && pkg upgrade -y
+    pkg update -y && pkg upgrade -y || {
+        echo -e "${C_FAIL}Failed to update packages. Please check your internet connection or Termux repository.${C_RESET}"
+        return 1
+    }
     echo -e "${C_SUCCESS}Package check and update completed.${C_RESET}"
 }
 
@@ -193,7 +199,7 @@ while true; do
         if [ -s "$ip_file" ]; then
             read -p "Do you want to ping all resolved IPs? (y=Yes / 4=Menu / 5=Exit): " -n 1 -r
             echo
-            [[ $REPLY == "4" ]] && break 2
+            [[ $REPLY == "4" ]] && continue 2  # Changed from break 2 to continue 2
             [[ $REPLY == "5" ]] && rm -f "$temp_domains" && exit 0
             [[ ! $REPLY =~ ^[Yy]$ ]] && break
             echo -e "\nPinging IP addresses (2 packets each)..."
